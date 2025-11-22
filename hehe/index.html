@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Amerie</title>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #ffffff;
+        color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: scroll;
+      }
+
+      .container {
+        text-align: center;
+        padding: 30px 20px;
+        max-width: 600px;
+        animation: fadeIn 1.5s ease;
+      }
+
+      h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+        color: #d4a017; /* Elegant gold */
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      .line {
+        width: 80px;
+        height: 3px;
+        background: #d4a017;
+        margin: 15px auto;
+        border-radius: 10px;
+      }
+
+      p {
+        font-size: 18px;
+        line-height: 1.7;
+        margin-top: 20px;
+        color: #444;
+      }
+
+      button {
+        margin-top: 25px;
+        padding: 12px 28px;
+        background: #d4a017;
+        border: none;
+        border-radius: 6px;
+        font-size: 18px;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #b68e12;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Subtle floating gold circles (decoration) */
+      .circle {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(212, 160, 23, 0.15);
+        animation: float 6s ease-in-out infinite;
+      }
+
+      .c1 {
+        width: 120px;
+        height: 120px;
+        top: 10%;
+        left: 5%;
+      }
+      .c2 {
+        width: 80px;
+        height: 80px;
+        bottom: 12%;
+        right: 10%;
+        animation-delay: 2s;
+      }
+      .c3 {
+        width: 60px;
+        height: 60px;
+        top: 50%;
+        right: 20%;
+        animation-delay: 1s;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+
+    <div class="container" style="margin: auto">
+      <h1>Happy Birthday, Amerie ❤️</h1>
+      <div class="line"></div>
+
+      <p>
+        I made this little page for you because I wanted to give you something
+        that lasts — something you can come back to whenever you need a reminder
+        of how much you mean to me. <br /><br />You’re sweet, clingy in the
+        cutest ways, and honestly the person who makes my days feel lighter.
+        Even when you pull away a bit or get avoidant, my feelings never change.
+        I still choose you. I still love you. Every single time.<br /><br />
+        I appreciate you more than you know, and these virtual flowers are just
+        a small way of showing it. I hope they make you smile, even just a
+        little.<br /><br />
+        Thank you for being you. And I hope I get to celebrate many more
+        birthdays with you — for the rest of my life if you’ll let me. Happy
+        birthday, my babyyy. 🌸💗
+      </p>
+
+      <button id="myButton">Click Me</button>
+    </div>
+    <script>
+      document
+        .getElementById("myButton")
+        .addEventListener("click", function () {
+          window.location.href = "flowers.html";
+        });
+    </script>
+  </body>
+</html>
